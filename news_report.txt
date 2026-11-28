@@ -1,8 +1,30 @@
 === DAILY SCIENCE NEWS REPORT ===
-Generated on: 2026-11-27 17:43:00 UTC
+Generated on: 2026-11-28 16:28:27 UTC
 
 === NASA News ===
-No entries found or failed to parse feed.
+- APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph
+  Link: https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/
+
+- Artemis III Astronaut Andre Douglas Visits VAB
+  Link: https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/
+
+- NASA’s NG-25 Mission to Launch Pioneering Space Crops Research
+  Link: https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/
+
+- APOD: 2026 November 27 – The Moon Watchers
+  Link: https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/
+
+- APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis
+  Link: https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/
+
+- NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement
+  Link: https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement/
+
+- NASA Eyes Crop Candidates for Future Menus
+  Link: https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus/
+
+- Childhood, Career Come Full Circle for Budget Analyst at NASA Goddard
+  Link: https://www.nasa.gov/centers-and-facilities/goddard/childhood-career-come-full-circle-for-budget-analyst-at-nasa-goddard/
 
 === Space News ===
 - Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates
@@ -36,6 +58,18 @@ No entries found or failed to parse feed.
   Link: https://spacenews.com/cosmo-bee-to-flight-test-honeybee-hall-thruster-with-d-orbit-in-2027/
 
 === Universe Today ===
+- NASA’s Giant Pressure Cooker Reveals How Venus Hides Clues to Its Potential Watery Past
+  Link: https://www.universetoday.com/articles/nasas-giant-pressure-cooker-reveals-how-venus-hides-clues-to-its-potential-watery-past
+
+- BepiColombo Captures Mercury Orbit After 8-Year Trip
+  Link: https://www.universetoday.com/articles/bepicolombo-captures-mercury-orbit-after-8-year-trip
+
+- Nuclear Pathfinder Mission To Ceres Would Usher In Era Of Interplanetary Transport
+  Link: https://www.universetoday.com/articles/nuclear-pathfinder-mission-to-ceres-would-usher-in-era-of-interplanetary-transport
+
+- The ESO is Deeply Concerned About Space Data Centers, and the Rest of Us Should Be Too
+  Link: https://www.universetoday.com/articles/the-eso-is-deeply-concerned-about-space-data-centers-and-the-rest-of-us-should-be-too
+
 - Should Space Data Centers Run on Solar Panels, Nuclear Reactors, or Both?
   Link: https://www.universetoday.com/articles/should-space-data-centers-run-on-solar-panels-nuclear-reactors-or-both
 
@@ -47,15 +81,6 @@ No entries found or failed to parse feed.
 
 - Detection of Vaporized Rock Reveals the Birth of a Solar System
   Link: https://www.universetoday.com/articles/detection-of-vaporized-rock-reveals-the-birth-of-a-solar-system
-
-- Robots, Not Astronauts, Will Have to Fix Space Data Centers
-  Link: https://www.universetoday.com/articles/robots-not-astronauts-will-have-to-fix-space-data-centers
-
-- Chang'e-6 Samples Reveal the Violent Chain Reaction That Built the Moon’s Largest Crater
-  Link: https://www.universetoday.com/articles/change-6-samples-reveal-the-violent-chain-reaction-that-built-the-moons-largest-crater
-
-- Euclid's Record-Setting Quasar Probes Black Hole Formation
-  Link: https://www.universetoday.com/articles/euclids-record-setting-quasar-probes-black-hole-formation
 
 === ESA Top News ===
 - Ozone hole one of the largest in decades
