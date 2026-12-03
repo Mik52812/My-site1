@@ -1,32 +1,32 @@
 === DAILY SCIENCE NEWS REPORT ===
-Generated on: 2026-12-02 05:10:27 UTC
+Generated on: 2026-12-03 09:34:53 UTC
 
 === NASA News ===
-- NASA Launches Foundation Model to Support Medical Research
-  Link: https://science.nasa.gov/science-research/biological-foundation-model-open-source/
+- APOD: 2026 December 3 – The Dragon’s Egg
+  Link: https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/
 
-- What’s Up: December 2026 Skywatching Tips from NASA
-  Link: https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/
+- Expedition 74 Crew Reflects on Mission, Honors Teams on Earth
+  Link: https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/
 
-- Hubble Spots Sea of Stars
-  Link: https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/
+- Approach Above Africa
+  Link: https://www.nasa.gov/image-article/approach-above-africa/
 
-- APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact
-  Link: https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/
+- NASA Data Captures El Niño’s Kelvin Waves Off California Coastline
+  Link: https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/
 
-- Hubble Studies Galaxy Similar to Milky Way
-  Link: https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/
+- NASA Town Hall Schedule at AGU Fall Meeting
+  Link: https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/
 
-- APOD: 2026 November 30 – Supermoon Before Star Cluster
-  Link: https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/
-
-- NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25
-  Link: https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/
-
-- APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud
-  Link: https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/
+- APOD: 2026 December 2 – The Curious Case of Abell 35
+  Link: https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/
 
 === Space News ===
+- Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy
+  Link: https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/
+
+- Basalt Space: Why we’re here.
+  Link: https://spacenews.com/basalt-space-why-were-here/
+
 - Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit
   Link: https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/
 
@@ -51,13 +51,16 @@ Generated on: 2026-12-02 05:10:27 UTC
 - The sweet spot for constellation size
   Link: https://spacenews.com/the-sweet-spot-for-constellation-size/
 
-- Making the case for optical
-  Link: https://spacenews.com/making-the-case-for-optical/
-
-- Flexell Space and ALATYR Sign MoU to Explore Solar Power Solutions for Orbital Data Centers
-  Link: https://spacenews.com/flexell-space-and-alatyr-sign-mou-to-explore-solar-power-solutions-for-orbital-data-centers/
-
 === Universe Today ===
+- How an Ancient Asteroid Cooked Interstellar Chemicals Before Crashing Onto a UK Driveway
+  Link: https://www.universetoday.com/articles/how-an-ancient-asteroid-cooked-interstellar-chemicals-before-crashing-onto-a-uk-driveway
+
+- NASA's DART Mission Created a Huge Crater on the Asteroid Dimorphos
+  Link: https://www.universetoday.com/articles/nasas-dart-mission-created-a-huge-crater-on-the-asteroid-dimorphos
+
+- Designing the "Eyes" of NASA’s Next Great Space Telescope
+  Link: https://www.universetoday.com/articles/designing-the-eyes-of-nasas-next-great-space-telescope
+
 - A 30-Year Movie of Tycho's Supernova's Expanding Blast Wave
   Link: https://www.universetoday.com/articles/a-30-year-movie-of-tychos-supernovas-expanding-blast-wave
 
@@ -76,19 +79,13 @@ Generated on: 2026-12-02 05:10:27 UTC
 - Enceladus' Icy Plumes Reveal Secrets Beneath Its Surface
   Link: https://www.universetoday.com/articles/enceladus-icy-plumes-reveal-secrets-beneath-its-surface
 
-- Water Vapor Reveals Black Hole Characteristics
-  Link: https://www.universetoday.com/articles/water-vapor-reveals-black-hole-characteristics
-
-- Faraway Object Beckons From The Very Infant Universe
-  Link: https://www.universetoday.com/articles/faraway-object-beckons-from-the-very-infant-universe
-
-- Searching for Trapped Dark Matter in the Sun, Earth, Jupiter and White Dwarfs
-  Link: https://www.universetoday.com/articles/searching-for-trapped-dark-matter-in-the-sun-earth-jupiter-and-white-dwarfs
-
-- This Year's Antarctic Ozone Hole Was One of the Largest in Almost 50 Years
-  Link: https://www.universetoday.com/articles/this-years-antarctic-ozone-hole-was-one-of-the-largest-in-almost-50-years
-
 === ESA Top News ===
+- Swarm unveils the impacts of different geomagnetic storms
+  Link: https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/swarm/swarm-unveils-the-impacts-of-different-geomagnetic-storms
+
+- Gaia unveils two-billion-star map of our galaxy and beyond
+  Link: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond
+
 - Hera Assemble! 10 ways we made ESA&#039;s asteroid mission
   Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-assemble-10-ways-we-made-esa-s-asteroid-mission
 
@@ -112,12 +109,6 @@ Generated on: 2026-12-02 05:10:27 UTC
 
 - Rain breaks up Earth’s natural sunshades
   Link: https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/earthcare/rain-breaks-up-earth-s-natural-sunshades
-
-- Watch live: Hera’s first images of post-impact asteroid Dimorphos
-  Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/watch-live-hera-s-first-images-of-post-impact-asteroid-dimorphos
-
-- Seven-spacecraft observatory to study plasma universe
-  Link: https://www.esa.int/articles/about-us/directorates/science/seven-spacecraft-observatory-to-study-plasma-universe
 
 === Phys.org Archaeology ===
 No matching news found for today based on keywords.
