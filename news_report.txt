@@ -1,26 +1,35 @@
 === DAILY SCIENCE NEWS REPORT ===
-Generated on: 2026-12-03 09:34:53 UTC
+Generated on: 2026-12-04 16:30:47 UTC
 
 === NASA News ===
-- APOD: 2026 December 3 – The Dragon’s Egg
-  Link: https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/
+- NASA, Italy to Provide Update on Moon Base Plans
+  Link: https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/
 
-- Expedition 74 Crew Reflects on Mission, Honors Teams on Earth
-  Link: https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/
+- NASA Volunteers Tracked Artemis II, Could Help Future Missions
+  Link: https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/
 
-- Approach Above Africa
-  Link: https://www.nasa.gov/image-article/approach-above-africa/
+- APOD: 2026 December 4 – Northern Mercury from BepiColombo
+  Link: https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/
 
-- NASA Data Captures El Niño’s Kelvin Waves Off California Coastline
-  Link: https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/
+- NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years
+  Link: https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/
 
-- NASA Town Hall Schedule at AGU Fall Meeting
-  Link: https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/
+- First Portion of NASA Hybrid Jet Engine Project Yields Successes
+  Link: https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/
 
-- APOD: 2026 December 2 – The Curious Case of Abell 35
-  Link: https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/
+- I Am Artemis: Patricia Ortiz
+  Link: https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/
+
+- Astronaut Installs IROSA
+  Link: https://www.nasa.gov/image-article/astronaut-installs-irosa/
 
 === Space News ===
+- Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware
+  Link: https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/
+
+- The threats to space and the space industry in 2027
+  Link: https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/
+
 - Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy
   Link: https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/
 
@@ -45,41 +54,35 @@ Generated on: 2026-12-03 09:34:53 UTC
 - The ‘bare-knuckled’ future of life in space with Tim Marshall
   Link: https://spacenews.com/the-bare-knuckled-future-of-life-in-space-with-tim-marshall/
 
-- Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution
-  Link: https://spacenews.com/simera-sense-spacemanic-zaitra-and-world-from-space-join-forces-on-an-end-to-end-dual-use-mission-solution/
-
-- The sweet spot for constellation size
-  Link: https://spacenews.com/the-sweet-spot-for-constellation-size/
-
 === Universe Today ===
+- Gaia's Newest Data Release Cements Its Status As A "Discovery Machine"
+  Link: https://www.universetoday.com/articles/gaias-newest-data-release-cements-its-status-as-a-discovery-machine
+
+- Searching for the "Fingerprints" of Dark Matter in the Universe
+  Link: https://www.universetoday.com/articles/searching-for-the-fingerprints-of-dark-matter-in-the-universe
+
+- Long Live the Water Bears, Maybe!
+  Link: https://www.universetoday.com/articles/long-live-the-water-bears-maybe
+
+- After More Than 8 Years and Nine Flybys, Bepi-Colombo is Orbiting Mercury
+  Link: https://www.universetoday.com/articles/after-more-than-8-years-and-nine-flybys-bepi-colombo-is-orbiting-mercury
+
+- Zapping Moon Dirt With Electricity Could Keep Future Astronauts Breathing
+  Link: https://www.universetoday.com/articles/zapping-moon-dirt-with-electricity-could-keep-future-astronauts-breathing
+
+- Colliding Sunspots Generate Powerful Flares
+  Link: https://www.universetoday.com/articles/colliding-sunspots-generate-powerful-flares
+
 - How an Ancient Asteroid Cooked Interstellar Chemicals Before Crashing Onto a UK Driveway
   Link: https://www.universetoday.com/articles/how-an-ancient-asteroid-cooked-interstellar-chemicals-before-crashing-onto-a-uk-driveway
 
 - NASA's DART Mission Created a Huge Crater on the Asteroid Dimorphos
   Link: https://www.universetoday.com/articles/nasas-dart-mission-created-a-huge-crater-on-the-asteroid-dimorphos
 
-- Designing the "Eyes" of NASA’s Next Great Space Telescope
-  Link: https://www.universetoday.com/articles/designing-the-eyes-of-nasas-next-great-space-telescope
-
-- A 30-Year Movie of Tycho's Supernova's Expanding Blast Wave
-  Link: https://www.universetoday.com/articles/a-30-year-movie-of-tychos-supernovas-expanding-blast-wave
-
-- The Rise of Astrosociology: How Can Archaeology and Inform Analog Astronaut Missions?
-  Link: https://www.universetoday.com/articles/the-rise-of-astrosociology-how-can-archaeology-and-inform-analog-astronaut-missions
-
-- ESA’s Hera Spies an Unusual ‘Asteroid Eclipse’
-  Link: https://www.universetoday.com/articles/esas-hera-spies-an-unusual-asteroid-eclipse
-
-- Chandra Uncovers Dust-Shrouded Details in a High-Mass X-ray Binary
-  Link: https://www.universetoday.com/articles/chandra-uncovers-dust-shrouded-details-in-a-high-mass-x-ray-binary
-
-- Exoplanet Hazes May Fuel Prebiotic Chemistry
-  Link: https://www.universetoday.com/articles/exoplanet-hazes-may-fuel-prebiotic-chemistry
-
-- Enceladus' Icy Plumes Reveal Secrets Beneath Its Surface
-  Link: https://www.universetoday.com/articles/enceladus-icy-plumes-reveal-secrets-beneath-its-surface
-
 === ESA Top News ===
+- Hera’s asteroid shows its crater face
+  Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2
+
 - Swarm unveils the impacts of different geomagnetic storms
   Link: https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/swarm/swarm-unveils-the-impacts-of-different-geomagnetic-storms
 
@@ -106,9 +109,6 @@ Generated on: 2026-12-03 09:34:53 UTC
 
 - Hera’s Didymos asteroid in eclipse
   Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-didymos-asteroid-in-eclipse
-
-- Rain breaks up Earth’s natural sunshades
-  Link: https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/earthcare/rain-breaks-up-earth-s-natural-sunshades
 
 === Phys.org Archaeology ===
 No matching news found for today based on keywords.
