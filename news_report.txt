@@ -1,7 +1,19 @@
 === DAILY SCIENCE NEWS REPORT ===
-Generated on: 2026-12-04 16:30:47 UTC
+Generated on: 2026-12-06 16:41:19 UTC
 
 === NASA News ===
+- APOD: 2026 December 6: Parker: Sounds of the Solar Wind
+  Link: https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/
+
+- APOD: 2026 December 5 – MESSENGER’s First Day
+  Link: https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/
+
+- Sols 5091-5096: The Little Camera That Could
+  Link: https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/
+
+- Artemis III Crew Inspects Orion
+  Link: https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/
+
 - NASA, Italy to Provide Update on Moon Base Plans
   Link: https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/
 
@@ -13,15 +25,6 @@ Generated on: 2026-12-04 16:30:47 UTC
 
 - NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years
   Link: https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/
-
-- First Portion of NASA Hybrid Jet Engine Project Yields Successes
-  Link: https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/
-
-- I Am Artemis: Patricia Ortiz
-  Link: https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/
-
-- Astronaut Installs IROSA
-  Link: https://www.nasa.gov/image-article/astronaut-installs-irosa/
 
 === Space News ===
 - Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware
@@ -55,6 +58,12 @@ Generated on: 2026-12-04 16:30:47 UTC
   Link: https://spacenews.com/the-bare-knuckled-future-of-life-in-space-with-tim-marshall/
 
 === Universe Today ===
+- NASA Data Yields New Method for Hunting Hard-to-Find Pulsars
+  Link: https://www.universetoday.com/articles/nasa-data-yields-new-method-for-hunting-hard-to-find-pulsars
+
+- Can The Milky Way's Gravitational Tides Explain The Puzzling Hot Jupiters?
+  Link: https://www.universetoday.com/articles/can-the-milky-ways-gravitational-tides-explain-the-puzzling-hot-jupiters
+
 - Gaia's Newest Data Release Cements Its Status As A "Discovery Machine"
   Link: https://www.universetoday.com/articles/gaias-newest-data-release-cements-its-status-as-a-discovery-machine
 
@@ -73,13 +82,10 @@ Generated on: 2026-12-04 16:30:47 UTC
 - Colliding Sunspots Generate Powerful Flares
   Link: https://www.universetoday.com/articles/colliding-sunspots-generate-powerful-flares
 
-- How an Ancient Asteroid Cooked Interstellar Chemicals Before Crashing Onto a UK Driveway
-  Link: https://www.universetoday.com/articles/how-an-ancient-asteroid-cooked-interstellar-chemicals-before-crashing-onto-a-uk-driveway
-
-- NASA's DART Mission Created a Huge Crater on the Asteroid Dimorphos
-  Link: https://www.universetoday.com/articles/nasas-dart-mission-created-a-huge-crater-on-the-asteroid-dimorphos
-
 === ESA Top News ===
+- BepiColombo orbiters to separate on 9–10 December
+  Link: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december
+
 - Hera’s asteroid shows its crater face
   Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2
 
@@ -107,8 +113,6 @@ Generated on: 2026-12-04 16:30:47 UTC
 - BepiColombo safely in Mercury orbit despite unexpected challenge
   Link: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge
 
-- Hera’s Didymos asteroid in eclipse
-  Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-didymos-asteroid-in-eclipse
-
 === Phys.org Archaeology ===
-No matching news found for today based on keywords.
+- Colosseum laser scans suggest lost inscription may have honored an emperor the Senate tried to erase
+  Link: https://phys.org/news/2026-12-colosseum-laser-scans-lost-inscription.html
