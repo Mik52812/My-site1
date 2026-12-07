@@ -1,30 +1,30 @@
 === DAILY SCIENCE NEWS REPORT ===
-Generated on: 2026-12-06 16:41:19 UTC
+Generated on: 2026-12-07 21:09:09 UTC
 
 === NASA News ===
-- APOD: 2026 December 6: Parker: Sounds of the Solar Wind
-  Link: https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/
+- NASA Releases First Images From Nancy Grace Roman Space Telescope
+  Link: https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/
 
-- APOD: 2026 December 5 – MESSENGER’s First Day
-  Link: https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/
+- NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth
+  Link: https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/
 
-- Sols 5091-5096: The Little Camera That Could
-  Link: https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/
+- NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole
+  Link: https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/
 
-- Artemis III Crew Inspects Orion
-  Link: https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/
+- NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster
+  Link: https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/
 
-- NASA, Italy to Provide Update on Moon Base Plans
-  Link: https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/
+- In Single New Image, NASA’s Roman Captures Galaxy in Flux
+  Link: https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/
 
-- NASA Volunteers Tracked Artemis II, Could Help Future Missions
-  Link: https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/
+- NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae
+  Link: https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/
 
-- APOD: 2026 December 4 – Northern Mercury from BepiColombo
-  Link: https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/
+- NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud
+  Link: https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/
 
-- NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years
-  Link: https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/
+- NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex
+  Link: https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/
 
 === Space News ===
 - Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware
@@ -58,6 +58,15 @@ Generated on: 2026-12-06 16:41:19 UTC
   Link: https://spacenews.com/the-bare-knuckled-future-of-life-in-space-with-tim-marshall/
 
 === Universe Today ===
+- Hot Jupiters: Astronomers Seek a Link Between Their Metallicities and Their Orbital Tilts
+  Link: https://www.universetoday.com/articles/hot-jupiters-astronomers-seek-a-link-between-their-metallicities-and-their-orbital-tilts
+
+- Taming the Chaos in Low-Earth Orbit With Better Data
+  Link: https://www.universetoday.com/articles/taming-the-chaos-in-low-earth-orbit-with-better-data
+
+- The Rise of Astrosociology: The Societal Benefits of Analog Missions
+  Link: https://www.universetoday.com/articles/the-rise-of-astrosociology-the-societal-benefits-of-analog-missions
+
 - NASA Data Yields New Method for Hunting Hard-to-Find Pulsars
   Link: https://www.universetoday.com/articles/nasa-data-yields-new-method-for-hunting-hard-to-find-pulsars
 
@@ -78,9 +87,6 @@ Generated on: 2026-12-06 16:41:19 UTC
 
 - Zapping Moon Dirt With Electricity Could Keep Future Astronauts Breathing
   Link: https://www.universetoday.com/articles/zapping-moon-dirt-with-electricity-could-keep-future-astronauts-breathing
-
-- Colliding Sunspots Generate Powerful Flares
-  Link: https://www.universetoday.com/articles/colliding-sunspots-generate-powerful-flares
 
 === ESA Top News ===
 - BepiColombo orbiters to separate on 9–10 December
@@ -114,5 +120,8 @@ Generated on: 2026-12-06 16:41:19 UTC
   Link: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge
 
 === Phys.org Archaeology ===
+- Enough to feed an army: Roman food supply networks stretched across Britain, even deep into highland Scotland
+  Link: https://phys.org/news/2026-12-army-roman-food-networks-britain.html
+
 - Colosseum laser scans suggest lost inscription may have honored an emperor the Senate tried to erase
   Link: https://phys.org/news/2026-12-colosseum-laser-scans-lost-inscription.html
