@@ -1,32 +1,41 @@
 === DAILY SCIENCE NEWS REPORT ===
-Generated on: 2026-12-07 21:09:09 UTC
+Generated on: 2026-12-08 19:52:38 UTC
 
 === NASA News ===
-- NASA Releases First Images From Nancy Grace Roman Space Telescope
-  Link: https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/
+- NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’
+  Link: https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/
 
-- NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth
-  Link: https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/
+- NASA’s IMAP Reveals New Structures at Solar System’s Edge
+  Link: https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/
 
-- NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole
-  Link: https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/
+- NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region
+  Link: https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/
 
-- NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster
-  Link: https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/
+- Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia
+  Link: https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/
 
-- In Single New Image, NASA’s Roman Captures Galaxy in Flux
-  Link: https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/
+- Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch
+  Link: https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/
 
-- NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae
-  Link: https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/
+- Technicians Prepare Electra-Lite Radio for NASA’s Perseverance
+  Link: https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/
 
-- NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud
-  Link: https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/
+- Perseverance Captures a Record-Breaking Drive
+  Link: https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/
 
-- NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex
-  Link: https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/
+- Curiosity’s Close-Up of the ‘Nazca’ Drill Hole
+  Link: https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/
+
+- Curiosity’s Close-up of Crystal Forms on ‘Nazca’
+  Link: https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca/
+
+- Curiosity’s Panorama of ‘Mishe Mokwa’ Butte
+  Link: https://science.nasa.gov/photojournal/curiositys-panorama-of-mishe-mokwa-butte/
 
 === Space News ===
+- Craft Prospect builds the foundations of Smart, Secure, Space
+  Link: https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/
+
 - Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware
   Link: https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/
 
@@ -54,10 +63,22 @@ Generated on: 2026-12-07 21:09:09 UTC
 - Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates
   Link: https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/
 
-- The ‘bare-knuckled’ future of life in space with Tim Marshall
-  Link: https://spacenews.com/the-bare-knuckled-future-of-life-in-space-with-tim-marshall/
-
 === Universe Today ===
+- How Chemistry Learns, Competes, and Passes Ideas On
+  Link: https://www.universetoday.com/articles/how-chemistry-learns-competes-and-passes-ideas-on
+
+- Roman's Coronagraphic Instrument Demonstrates Its Starlight-blocking Power
+  Link: https://www.universetoday.com/articles/romans-coronagraphic-instrument-demonstrates-its-starlight-blocking-power
+
+- Shooting Space Junk With Lasers From High-Altitude Balloons
+  Link: https://www.universetoday.com/articles/shooting-space-junk-with-lasers-from-high-altitude-balloons
+
+- A Nuclear-Powered Starship Mission Could Bring Back Pieces of Enceladus in Under 20 Years
+  Link: https://www.universetoday.com/articles/a-nuclear-powered-starship-mission-could-bring-back-pieces-of-enceladus-in-under-20-years
+
+- Nancy Grace Roman's First Images: Surprises and Discoveries Everywhere
+  Link: https://www.universetoday.com/articles/nancy-grace-romans-first-images-surprises-and-discoveries-everywhere
+
 - Hot Jupiters: Astronomers Seek a Link Between Their Metallicities and Their Orbital Tilts
   Link: https://www.universetoday.com/articles/hot-jupiters-astronomers-seek-a-link-between-their-metallicities-and-their-orbital-tilts
 
@@ -73,22 +94,10 @@ Generated on: 2026-12-07 21:09:09 UTC
 - Can The Milky Way's Gravitational Tides Explain The Puzzling Hot Jupiters?
   Link: https://www.universetoday.com/articles/can-the-milky-ways-gravitational-tides-explain-the-puzzling-hot-jupiters
 
-- Gaia's Newest Data Release Cements Its Status As A "Discovery Machine"
-  Link: https://www.universetoday.com/articles/gaias-newest-data-release-cements-its-status-as-a-discovery-machine
-
-- Searching for the "Fingerprints" of Dark Matter in the Universe
-  Link: https://www.universetoday.com/articles/searching-for-the-fingerprints-of-dark-matter-in-the-universe
-
-- Long Live the Water Bears, Maybe!
-  Link: https://www.universetoday.com/articles/long-live-the-water-bears-maybe
-
-- After More Than 8 Years and Nine Flybys, Bepi-Colombo is Orbiting Mercury
-  Link: https://www.universetoday.com/articles/after-more-than-8-years-and-nine-flybys-bepi-colombo-is-orbiting-mercury
-
-- Zapping Moon Dirt With Electricity Could Keep Future Astronauts Breathing
-  Link: https://www.universetoday.com/articles/zapping-moon-dirt-with-electricity-could-keep-future-astronauts-breathing
-
 === ESA Top News ===
+- First images from Roman space telescope unveiled
+  Link: https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled
+
 - BepiColombo orbiters to separate on 9–10 December
   Link: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december
 
@@ -115,9 +124,6 @@ Generated on: 2026-12-07 21:09:09 UTC
 
 - Euclid breaks own quasar record by 40 million years
   Link: https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-breaks-own-quasar-record-by-40-million-years
-
-- BepiColombo safely in Mercury orbit despite unexpected challenge
-  Link: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge
 
 === Phys.org Archaeology ===
 - Enough to feed an army: Roman food supply networks stretched across Britain, even deep into highland Scotland
