@@ -1,38 +1,44 @@
 === DAILY SCIENCE NEWS REPORT ===
-Generated on: 2026-12-08 19:52:38 UTC
+Generated on: 2026-12-09 22:53:56 UTC
 
 === NASA News ===
-- NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’
-  Link: https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/
+- NASA Awards Moon Base Transportation Engineering Support Contract
+  Link: https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/
 
-- NASA’s IMAP Reveals New Structures at Solar System’s Edge
-  Link: https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/
+- NASA Upgrades Weather Models for Weeks, Months Ahead
+  Link: https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/
 
-- NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region
-  Link: https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/
+- NASA Invites Media to Artemis III Short Stack Tanking Test
+  Link: https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/
 
-- Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia
-  Link: https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/
+- NASA’s Chandra Confirms Record-Breaking Black Hole Pair
+  Link: https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/
 
-- Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch
-  Link: https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/
+- Texas A&M University Opens Space Institute Near NASA Johnson
+  Link: https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/
 
-- Technicians Prepare Electra-Lite Radio for NASA’s Perseverance
-  Link: https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/
+- A Colorful View from the International Space Station
+  Link: https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/
 
-- Perseverance Captures a Record-Breaking Drive
-  Link: https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/
+- NASA Missions Benefit US Economy with Jobs, New Technologies
+  Link: https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/
 
-- Curiosity’s Close-Up of the ‘Nazca’ Drill Hole
-  Link: https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/
+- NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon
+  Link: https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/
 
-- Curiosity’s Close-up of Crystal Forms on ‘Nazca’
-  Link: https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca/
+- NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope
+  Link: https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/
 
-- Curiosity’s Panorama of ‘Mishe Mokwa’ Butte
-  Link: https://science.nasa.gov/photojournal/curiositys-panorama-of-mishe-mokwa-butte/
+- NASA’s Europa Clipper Captures Crescent Earth
+  Link: https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/
 
 === Space News ===
+- Finding the gaps in space situational awareness
+  Link: https://spacenews.com/finding-the-gaps-in-space-situational-awareness/
+
+- AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale
+  Link: https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/
+
 - Craft Prospect builds the foundations of Smart, Secure, Space
   Link: https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/
 
@@ -57,13 +63,22 @@ Generated on: 2026-12-08 19:52:38 UTC
 - Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering
   Link: https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/
 
-- OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight
-  Link: https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/
-
-- Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates
-  Link: https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/
-
 === Universe Today ===
+- NASA’s IMAP Takes Its Turn in the Spotlight, Reveals New Structures in the Heliosphere
+  Link: https://www.universetoday.com/articles/nasas-imap-takes-its-turn-in-the-spotlight-reveals-new-structures-in-the-heliosphere
+
+- NASA and Italian Space Agency Partner to Build and Launch Lunar Base Habitat
+  Link: https://www.universetoday.com/articles/nasa-and-italian-space-agency-partner-to-build-and-launch-lunar-base-habitat
+
+- Rogue Moons: The Next Frontier of Habitability?
+  Link: https://www.universetoday.com/articles/rogue-moons-the-next-frontier-of-habitability
+
+- Shenzhou-23 Crew Returns Safely to Earth
+  Link: https://www.universetoday.com/articles/shenzhou-23-crew-returns-safely-to-earth
+
+- Chinese Researchers Develop a Mathematical Model for Estimating the Age of Lunar Craters
+  Link: https://www.universetoday.com/articles/chinese-researchers-develop-a-mathematical-model-for-estimating-the-age-of-lunar-craters
+
 - How Chemistry Learns, Competes, and Passes Ideas On
   Link: https://www.universetoday.com/articles/how-chemistry-learns-competes-and-passes-ideas-on
 
@@ -75,24 +90,6 @@ Generated on: 2026-12-08 19:52:38 UTC
 
 - A Nuclear-Powered Starship Mission Could Bring Back Pieces of Enceladus in Under 20 Years
   Link: https://www.universetoday.com/articles/a-nuclear-powered-starship-mission-could-bring-back-pieces-of-enceladus-in-under-20-years
-
-- Nancy Grace Roman's First Images: Surprises and Discoveries Everywhere
-  Link: https://www.universetoday.com/articles/nancy-grace-romans-first-images-surprises-and-discoveries-everywhere
-
-- Hot Jupiters: Astronomers Seek a Link Between Their Metallicities and Their Orbital Tilts
-  Link: https://www.universetoday.com/articles/hot-jupiters-astronomers-seek-a-link-between-their-metallicities-and-their-orbital-tilts
-
-- Taming the Chaos in Low-Earth Orbit With Better Data
-  Link: https://www.universetoday.com/articles/taming-the-chaos-in-low-earth-orbit-with-better-data
-
-- The Rise of Astrosociology: The Societal Benefits of Analog Missions
-  Link: https://www.universetoday.com/articles/the-rise-of-astrosociology-the-societal-benefits-of-analog-missions
-
-- NASA Data Yields New Method for Hunting Hard-to-Find Pulsars
-  Link: https://www.universetoday.com/articles/nasa-data-yields-new-method-for-hunting-hard-to-find-pulsars
-
-- Can The Milky Way's Gravitational Tides Explain The Puzzling Hot Jupiters?
-  Link: https://www.universetoday.com/articles/can-the-milky-ways-gravitational-tides-explain-the-puzzling-hot-jupiters
 
 === ESA Top News ===
 - First images from Roman space telescope unveiled
@@ -128,6 +125,3 @@ Generated on: 2026-12-08 19:52:38 UTC
 === Phys.org Archaeology ===
 - Enough to feed an army: Roman food supply networks stretched across Britain, even deep into highland Scotland
   Link: https://phys.org/news/2026-12-army-roman-food-networks-britain.html
-
-- Colosseum laser scans suggest lost inscription may have honored an emperor the Senate tried to erase
-  Link: https://phys.org/news/2026-12-colosseum-laser-scans-lost-inscription.html
