@@ -1,7 +1,25 @@
 === DAILY SCIENCE NEWS REPORT ===
-Generated on: 2026-12-09 22:53:56 UTC
+Generated on: 2026-12-11 00:50:20 UTC
 
 === NASA News ===
+- More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers
+  Link: https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/
+
+- NASA’s Space Station Research Advances Future Moon, Mars Infrastructure
+  Link: https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/
+
+- Replica Spacesuit at Embassy of Italy
+  Link: https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/
+
+- NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies
+  Link: https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/
+
+- APOD: 2026 December 10 – Toward the Galactic Center Roman
+  Link: https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/
+
+- NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life
+  Link: https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/
+
 - NASA Awards Moon Base Transportation Engineering Support Contract
   Link: https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/
 
@@ -11,28 +29,13 @@ Generated on: 2026-12-09 22:53:56 UTC
 - NASA Invites Media to Artemis III Short Stack Tanking Test
   Link: https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/
 
-- NASA’s Chandra Confirms Record-Breaking Black Hole Pair
-  Link: https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/
-
-- Texas A&M University Opens Space Institute Near NASA Johnson
-  Link: https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/
-
-- A Colorful View from the International Space Station
-  Link: https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/
-
-- NASA Missions Benefit US Economy with Jobs, New Technologies
-  Link: https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/
-
-- NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon
-  Link: https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/
-
-- NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope
-  Link: https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/
-
-- NASA’s Europa Clipper Captures Crescent Earth
-  Link: https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/
-
 === Space News ===
+- Space Force targets budget and procurement rules in next phase of reforms
+  Link: https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/
+
+- A new test for Space Force acquisition
+  Link: https://spacenews.com/a-new-test-for-space-force-acquisition/
+
 - Finding the gaps in space situational awareness
   Link: https://spacenews.com/finding-the-gaps-in-space-situational-awareness/
 
@@ -57,41 +60,41 @@ Generated on: 2026-12-09 22:53:56 UTC
 - Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit
   Link: https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/
 
-- What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists
-  Link: https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/
-
-- Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering
-  Link: https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/
-
 === Universe Today ===
+- The Asteroids That Brought Water to Earth Created Their Own Carbon, Says Yale Study
+  Link: https://www.universetoday.com/articles/the-asteroids-that-brought-water-to-earth-created-their-own-carbon-says-yale-study
+
+- Mars Has A Lot To Teach Us About Exoplanet Habitability
+  Link: https://www.universetoday.com/articles/mars-has-a-lot-to-teach-us-about-exoplanet-habitability
+
+- Why Smart Machines Still Can't Rebuild Their Own Factories
+  Link: https://www.universetoday.com/articles/why-smart-machines-still-cant-rebuild-their-own-factories
+
+- Asteroid Sleuths Identify 6,200 New Prospects in Rubin Observatory Data
+  Link: https://www.universetoday.com/articles/asteroid-sleuths-identify-6200-new-prospects-in-rubin-observatory-data
+
+- Firing Harpoons Into a Moon Crater Could Build Humanity’s Biggest Radio Telescope
+  Link: https://www.universetoday.com/articles/firing-harpoons-into-a-moon-crater-could-build-humanitys-biggest-radio-telescope
+
+- This Autonomous Hovering Robot Could Explore Lunar Lava Tubes
+  Link: https://www.universetoday.com/articles/this-autonomous-hovering-robot-could-explore-lunar-lava-tubes
+
+- Enigmatic Planetary Nebulae Remain Key To Milky Way’s Chemical Enrichment
+  Link: https://www.universetoday.com/articles/enigmatic-planetary-nebulae-remain-key-to-milky-ways-chemical-enrichment
+
 - NASA’s IMAP Takes Its Turn in the Spotlight, Reveals New Structures in the Heliosphere
   Link: https://www.universetoday.com/articles/nasas-imap-takes-its-turn-in-the-spotlight-reveals-new-structures-in-the-heliosphere
 
 - NASA and Italian Space Agency Partner to Build and Launch Lunar Base Habitat
   Link: https://www.universetoday.com/articles/nasa-and-italian-space-agency-partner-to-build-and-launch-lunar-base-habitat
 
-- Rogue Moons: The Next Frontier of Habitability?
-  Link: https://www.universetoday.com/articles/rogue-moons-the-next-frontier-of-habitability
-
-- Shenzhou-23 Crew Returns Safely to Earth
-  Link: https://www.universetoday.com/articles/shenzhou-23-crew-returns-safely-to-earth
-
-- Chinese Researchers Develop a Mathematical Model for Estimating the Age of Lunar Craters
-  Link: https://www.universetoday.com/articles/chinese-researchers-develop-a-mathematical-model-for-estimating-the-age-of-lunar-craters
-
-- How Chemistry Learns, Competes, and Passes Ideas On
-  Link: https://www.universetoday.com/articles/how-chemistry-learns-competes-and-passes-ideas-on
-
-- Roman's Coronagraphic Instrument Demonstrates Its Starlight-blocking Power
-  Link: https://www.universetoday.com/articles/romans-coronagraphic-instrument-demonstrates-its-starlight-blocking-power
-
-- Shooting Space Junk With Lasers From High-Altitude Balloons
-  Link: https://www.universetoday.com/articles/shooting-space-junk-with-lasers-from-high-altitude-balloons
-
-- A Nuclear-Powered Starship Mission Could Bring Back Pieces of Enceladus in Under 20 Years
-  Link: https://www.universetoday.com/articles/a-nuclear-powered-starship-mission-could-bring-back-pieces-of-enceladus-in-under-20-years
-
 === ESA Top News ===
+- Arrival: BepiColombo becomes first two-spacecraft mission at Mercury
+  Link: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury
+
+- Deep space first: Hera asteroid mission learns to fly itself
+  Link: https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself
+
 - First images from Roman space telescope unveiled
   Link: https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled
 
@@ -116,12 +119,6 @@ Generated on: 2026-12-09 22:53:56 UTC
 - Watch live: Gaia releases its largest-ever goldmine of cosmic data
   Link: https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data
 
-- Hera reveals stadium-sized asteroid crater from spacecraft impact
-  Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact
-
-- Euclid breaks own quasar record by 40 million years
-  Link: https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-breaks-own-quasar-record-by-40-million-years
-
 === Phys.org Archaeology ===
-- Enough to feed an army: Roman food supply networks stretched across Britain, even deep into highland Scotland
-  Link: https://phys.org/news/2026-12-army-roman-food-networks-britain.html
+- The Ph.D. that took more than 50 years: Graduate completes study of ancient Greek money
+  Link: https://phys.org/news/2026-12-phd-years-ancient-greek-money.html
