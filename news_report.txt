@@ -1,11 +1,13 @@
 === DAILY SCIENCE NEWS REPORT ===
-Generated on: 2026-12-12 00:57:34 UTC
+Generated on: 2026-12-12 23:29:33 UTC
 
 === NASA News ===
-- Historical Wind Tunnel Gallery
-  Link: https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/
+No entries found or failed to parse feed.
 
 === Space News ===
+- What comes next for the Space Development Agency
+  Link: https://spacenews.com/what-comes-next-for-the-space-development-agency/
+
 - Space Force targets budget and procurement rules in next phase of reforms
   Link: https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/
 
@@ -33,10 +35,13 @@ Generated on: 2026-12-12 00:57:34 UTC
 - Basalt Space: Why we’re here.
   Link: https://spacenews.com/basalt-space-why-were-here/
 
-- Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit
-  Link: https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/
-
 === Universe Today ===
+- ALMA Data Suggests Black Holes May Not Supress Star Formation After All
+  Link: https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all
+
+- Chinese Probe Collects Sample From Rocky Asteroid — So What's Next?
+  Link: https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next
+
 - The Roman's Detailed View of a Changing Galaxy
   Link: https://www.universetoday.com/articles/the-romans-detailed-view-of-a-changing-galaxy
 
@@ -57,12 +62,6 @@ Generated on: 2026-12-12 00:57:34 UTC
 
 - Asteroid Sleuths Identify 6,200 New Prospects in Rubin Observatory Data
   Link: https://www.universetoday.com/articles/asteroid-sleuths-identify-6200-new-prospects-in-rubin-observatory-data
-
-- Firing Harpoons Into a Moon Crater Could Build Humanity’s Biggest Radio Telescope
-  Link: https://www.universetoday.com/articles/firing-harpoons-into-a-moon-crater-could-build-humanitys-biggest-radio-telescope
-
-- This Autonomous Hovering Robot Could Explore Lunar Lava Tubes
-  Link: https://www.universetoday.com/articles/this-autonomous-hovering-robot-could-explore-lunar-lava-tubes
 
 === ESA Top News ===
 - Hera’s asteroids glimpsed in alignment
