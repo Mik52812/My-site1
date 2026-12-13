@@ -1,8 +1,18 @@
 === DAILY SCIENCE NEWS REPORT ===
-Generated on: 2026-12-12 23:29:33 UTC
+Generated on: 2026-12-13 23:19:30 UTC
 
 === NASA News ===
-No entries found or failed to parse feed.
+- Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year
+  Link: https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/
+
+- APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes
+  Link: https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/
+
+- APOD: 2026 December 12 – Phaethon’s Brood
+  Link: https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/
+
+- Historical Wind Tunnel Gallery
+  Link: https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/
 
 === Space News ===
 - What comes next for the Space Development Agency
@@ -36,6 +46,12 @@ No entries found or failed to parse feed.
   Link: https://spacenews.com/basalt-space-why-were-here/
 
 === Universe Today ===
+- Could a Spacecraft Surf Its Own Gravitational Waves?
+  Link: https://www.universetoday.com/articles/could-a-spacecraft-surf-its-own-gravitational-waves
+
+- AI Spots Ancient Quasars Hidden in Deep-Sky Surveys
+  Link: https://www.universetoday.com/articles/ai-spots-ancient-quasars-hidden-in-deep-sky-surveys
+
 - ALMA Data Suggests Black Holes May Not Supress Star Formation After All
   Link: https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all
 
@@ -53,15 +69,6 @@ No entries found or failed to parse feed.
 
 - The Asteroids That Brought Water to Earth Created Their Own Carbon, Says Yale Study
   Link: https://www.universetoday.com/articles/the-asteroids-that-brought-water-to-earth-created-their-own-carbon-says-yale-study
-
-- Mars Has A Lot To Teach Us About Exoplanet Habitability
-  Link: https://www.universetoday.com/articles/mars-has-a-lot-to-teach-us-about-exoplanet-habitability
-
-- Why Smart Machines Still Can't Rebuild Their Own Factories
-  Link: https://www.universetoday.com/articles/why-smart-machines-still-cant-rebuild-their-own-factories
-
-- Asteroid Sleuths Identify 6,200 New Prospects in Rubin Observatory Data
-  Link: https://www.universetoday.com/articles/asteroid-sleuths-identify-6200-new-prospects-in-rubin-observatory-data
 
 === ESA Top News ===
 - Hera’s asteroids glimpsed in alignment
