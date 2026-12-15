@@ -1,7 +1,19 @@
 === DAILY SCIENCE NEWS REPORT ===
-Generated on: 2026-12-13 23:19:30 UTC
+Generated on: 2026-12-15 04:13:09 UTC
 
 === NASA News ===
+- NASA Invites Media to Boeing’s Starliner Launch
+  Link: https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/
+
+- Cyclones Spinning in Opposite Directions
+  Link: https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/
+
+- NASA Data to Discovery Challenge
+  Link: https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/
+
+- APOD: 2026 December 14 – Wings of the Seagull Nebula
+  Link: https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/
+
 - Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year
   Link: https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/
 
@@ -46,6 +58,18 @@ Generated on: 2026-12-13 23:19:30 UTC
   Link: https://spacenews.com/basalt-space-why-were-here/
 
 === Universe Today ===
+- The Rise of Astrosociology: The Human Condition and AI Stress Tools in Space
+  Link: https://www.universetoday.com/articles/the-rise-of-astrosociology-the-human-condition-and-ai-stress-tools-in-space
+
+- Hunting Hidden Black Holes With Space-Based Atomic Clocks
+  Link: https://www.universetoday.com/articles/hunting-hidden-black-holes-with-space-based-atomic-clocks
+
+- The JWST Spots Exomoons and Other Oddities in Orion
+  Link: https://www.universetoday.com/articles/the-jwst-spots-exomoons-and-other-oddities-in-orion
+
+- This Galaxy Has Lots of Gas, But Refuses to Form Stars
+  Link: https://www.universetoday.com/articles/this-galaxy-has-lots-of-gas-but-refuses-to-form-stars
+
 - Could a Spacecraft Surf Its Own Gravitational Waves?
   Link: https://www.universetoday.com/articles/could-a-spacecraft-surf-its-own-gravitational-waves
 
@@ -61,16 +85,13 @@ Generated on: 2026-12-13 23:19:30 UTC
 - The Roman's Detailed View of a Changing Galaxy
   Link: https://www.universetoday.com/articles/the-romans-detailed-view-of-a-changing-galaxy
 
-- Hello Earth, Goodbye Earth. The Europa Clipper's Parting Shots of Our Planet
-  Link: https://www.universetoday.com/articles/hello-earth-goodbye-earth-the-europa-clippers-parting-shots-of-our-planet
-
-- NASA Awards Contract for the Moon Base's Transportation System
-  Link: https://www.universetoday.com/articles/nasa-awards-contract-for-the-moon-bases-transportation-system
-
-- The Asteroids That Brought Water to Earth Created Their Own Carbon, Says Yale Study
-  Link: https://www.universetoday.com/articles/the-asteroids-that-brought-water-to-earth-created-their-own-carbon-says-yale-study
-
 === ESA Top News ===
+- Dimorphos asteroid casts shade on its Didymos parent
+  Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent
+
+- Watch live: MetOp-SG-B1 launch on Ariane 6
+  Link: https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6
+
 - Hera’s asteroids glimpsed in alignment
   Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment
 
@@ -94,12 +115,6 @@ Generated on: 2026-12-13 23:19:30 UTC
 
 - Gaia unveils two-billion-star map of our galaxy and beyond
   Link: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond
-
-- Hera Assemble! 10 ways we made ESA&#039;s asteroid mission
-  Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-assemble-10-ways-we-made-esa-s-asteroid-mission
-
-- Ozone hole one of the largest in decades
-  Link: https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-5p/ozone-hole-one-of-the-largest-in-decades
 
 === Phys.org Archaeology ===
 - The Ph.D. that took more than 50 years: Graduate completes study of ancient Greek money
