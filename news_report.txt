@@ -1,7 +1,22 @@
 === DAILY SCIENCE NEWS REPORT ===
-Generated on: 2026-12-15 04:13:09 UTC
+Generated on: 2026-12-16 03:18:55 UTC
 
 === NASA News ===
+- Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors
+  Link: https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/
+
+- NASA Sets Coverage for Crew-13 Dragon Space Station Relocation
+  Link: https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/
+
+- Great Egret at NASA Kennedy
+  Link: https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/
+
+- Multimedia: NASA Finds New Structures at Solar System’s Edge
+  Link: https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/
+
+- APOD: 2026 December 15 – Filaments on the Rotating Sun
+  Link: https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/
+
 - NASA Invites Media to Boeing’s Starliner Launch
   Link: https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/
 
@@ -10,21 +25,6 @@ Generated on: 2026-12-15 04:13:09 UTC
 
 - NASA Data to Discovery Challenge
   Link: https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/
-
-- APOD: 2026 December 14 – Wings of the Seagull Nebula
-  Link: https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/
-
-- Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year
-  Link: https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/
-
-- APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes
-  Link: https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/
-
-- APOD: 2026 December 12 – Phaethon’s Brood
-  Link: https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/
-
-- Historical Wind Tunnel Gallery
-  Link: https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/
 
 === Space News ===
 - What comes next for the Space Development Agency
@@ -51,13 +51,19 @@ Generated on: 2026-12-15 04:13:09 UTC
 - The threats to space and the space industry in 2027
   Link: https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/
 
-- Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy
-  Link: https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/
-
-- Basalt Space: Why we’re here.
-  Link: https://spacenews.com/basalt-space-why-were-here/
-
 === Universe Today ===
+- Carbon-Rich Molecules Write the Rules of Enceladus’s Ocean Floor
+  Link: https://www.universetoday.com/articles/carbon-rich-molecules-write-the-rules-of-enceladuss-ocean-floor
+
+- A 'Super' Long Night's Yule Moon Rounds Out 2026
+  Link: https://www.universetoday.com/articles/a-super-long-nights-moon-yule-moon
+
+- Satellites Can Detect AI Data Center Pollution From Space
+  Link: https://www.universetoday.com/articles/satellites-can-detect-ai-data-center-pollution-from-space
+
+- Trappist-1 System Could Be Plagued By False Positive Biosignatures, Says Paper
+  Link: https://www.universetoday.com/articles/trappist-1-system-could-be-plagued-by-false-positive-biosignatures-says-paper
+
 - The Rise of Astrosociology: The Human Condition and AI Stress Tools in Space
   Link: https://www.universetoday.com/articles/the-rise-of-astrosociology-the-human-condition-and-ai-stress-tools-in-space
 
@@ -70,22 +76,10 @@ Generated on: 2026-12-15 04:13:09 UTC
 - This Galaxy Has Lots of Gas, But Refuses to Form Stars
   Link: https://www.universetoday.com/articles/this-galaxy-has-lots-of-gas-but-refuses-to-form-stars
 
-- Could a Spacecraft Surf Its Own Gravitational Waves?
-  Link: https://www.universetoday.com/articles/could-a-spacecraft-surf-its-own-gravitational-waves
-
-- AI Spots Ancient Quasars Hidden in Deep-Sky Surveys
-  Link: https://www.universetoday.com/articles/ai-spots-ancient-quasars-hidden-in-deep-sky-surveys
-
-- ALMA Data Suggests Black Holes May Not Supress Star Formation After All
-  Link: https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all
-
-- Chinese Probe Collects Sample From Rocky Asteroid — So What's Next?
-  Link: https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next
-
-- The Roman's Detailed View of a Changing Galaxy
-  Link: https://www.universetoday.com/articles/the-romans-detailed-view-of-a-changing-galaxy
-
 === ESA Top News ===
+- ESA Member States make historic decision for Europe’s future in space exploration
+  Link: https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration
+
 - Dimorphos asteroid casts shade on its Didymos parent
   Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent
 
@@ -113,9 +107,5 @@ Generated on: 2026-12-15 04:13:09 UTC
 - Swarm unveils the impacts of different geomagnetic storms
   Link: https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/swarm/swarm-unveils-the-impacts-of-different-geomagnetic-storms
 
-- Gaia unveils two-billion-star map of our galaxy and beyond
-  Link: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond
-
 === Phys.org Archaeology ===
-- The Ph.D. that took more than 50 years: Graduate completes study of ancient Greek money
-  Link: https://phys.org/news/2026-12-phd-years-ancient-greek-money.html
+No matching news found for today based on keywords.
