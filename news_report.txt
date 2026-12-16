@@ -1,7 +1,22 @@
 === DAILY SCIENCE NEWS REPORT ===
-Generated on: 2026-12-16 03:18:55 UTC
+Generated on: 2026-12-16 18:30:26 UTC
 
 === NASA News ===
+- OSIRIS-APEX Sees Earth from a Distance
+  Link: https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/
+
+- Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt
+  Link: https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/
+
+- Contractor to Civil Servant: NASA Welcomes Micah Jones
+  Link: https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/
+
+- NASA’s Hubble Catches an Exploding Star
+  Link: https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/
+
+- APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula
+  Link: https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/
+
 - Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors
   Link: https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/
 
@@ -14,19 +29,13 @@ Generated on: 2026-12-16 03:18:55 UTC
 - Multimedia: NASA Finds New Structures at Solar System’s Edge
   Link: https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/
 
-- APOD: 2026 December 15 – Filaments on the Rotating Sun
-  Link: https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/
-
-- NASA Invites Media to Boeing’s Starliner Launch
-  Link: https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/
-
-- Cyclones Spinning in Opposite Directions
-  Link: https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/
-
-- NASA Data to Discovery Challenge
-  Link: https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/
-
 === Space News ===
+- Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities
+  Link: https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/
+
+- The Space Industry’s Next Giant Leap Starts at Purdue
+  Link: https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/
+
 - What comes next for the Space Development Agency
   Link: https://spacenews.com/what-comes-next-for-the-space-development-agency/
 
@@ -44,12 +53,6 @@ Generated on: 2026-12-16 03:18:55 UTC
 
 - Craft Prospect builds the foundations of Smart, Secure, Space
   Link: https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/
-
-- Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware
-  Link: https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/
-
-- The threats to space and the space industry in 2027
-  Link: https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/
 
 === Universe Today ===
 - Carbon-Rich Molecules Write the Rules of Enceladus’s Ocean Floor
