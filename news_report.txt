@@ -1,38 +1,44 @@
 === DAILY SCIENCE NEWS REPORT ===
-Generated on: 2026-12-17 14:44:17 UTC
+Generated on: 2026-12-18 14:29:45 UTC
 
 === NASA News ===
+- Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form
+  Link: https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/
+
+- APOD: 2026 December 18 – Candidate GRB Lens Pair
+  Link: https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/
+
+- A Gold View of the Blue Planet
+  Link: https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/
+
+- NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control
+  Link: https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/
+
+- Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles
+  Link: https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/
+
+- Northern Coalsack Nebula
+  Link: https://www.nasa.gov/image-article/northern-coalsack-nebula/
+
+- NASA Updates Exploration Architecture to Align with Space Policy
+  Link: https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/
+
 - APOD: 2026 December 17 – Geminids Between Winter Walnut Trees
   Link: https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/
 
 - Terra’s Parting Shot
   Link: https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/
 
-- Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim
-  Link: https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/
-
-- NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!
-  Link: https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/
-
-- EIC: BioSCape – Tracking Biodiversity Using NASA Satellites
-  Link: https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/
-
-- OSIRIS-APEX Sees Earth from a Distance
-  Link: https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/
-
-- Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt
-  Link: https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/
-
-- Contractor to Civil Servant: NASA Welcomes Micah Jones
-  Link: https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/
-
-- NASA’s Hubble Catches an Exploding Star
-  Link: https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/
-
-- APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula
-  Link: https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/
-
 === Space News ===
+- Using space to fix the weather forecast with Rei Goffer
+  Link: https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/
+
+- Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem
+  Link: https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/
+
+- Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission
+  Link: https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/
+
 - MVPCU: The Game-Changing Centralized Power Conditioning Unit
   Link: https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/
 
@@ -54,33 +60,27 @@ Generated on: 2026-12-17 14:44:17 UTC
 - Finding the gaps in space situational awareness
   Link: https://spacenews.com/finding-the-gaps-in-space-situational-awareness/
 
-- AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale
-  Link: https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/
-
-- Craft Prospect builds the foundations of Smart, Secure, Space
-  Link: https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/
-
 === Universe Today ===
+- The Latest Signatory to the Artemis Accords is Kazakhstan
+  Link: https://www.universetoday.com/articles/the-latest-signatory-to-the-artemis-accords-is-kazakhstan
+
+- Earth's Ocean Glint Will Help the Habitable Worlds Observatory in its Search
+  Link: https://www.universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search
+
+- Most Small Near-Earth Asteroids Are Spinning Wildly Fast
+  Link: https://www.universetoday.com/articles/most-small-near-earth-asteroids-are-spinning-wildly-fast
+
+- These SMBH Are Really Close Together and Could Merge in 2 Billion Years
+  Link: https://www.universetoday.com/articles/these-smbh-are-really-close-together-and-could-merge-in-2-billion-years
+
+- The Hubble Probes a Dark Nebula and Finds frEGGs
+  Link: https://www.universetoday.com/articles/the-hubble-probes-a-dark-nebula-and-finds-freggs
+
 - Could Hungry Martian Microbes Be Breathing in the Red Planet's Thin Air?
   Link: https://www.universetoday.com/articles/could-hungry-martian-microbes-be-breathing-in-the-red-planets-thin-air
 
 - A Brief-ish History of METI. Part V: METI as its Own Field of Study
   Link: https://www.universetoday.com/articles/a-brief-ish-history-of-meti-part-v-meti-as-its-own-field-of-study
-
-- Carbon-Rich Molecules Write the Rules of Enceladus’s Ocean Floor
-  Link: https://www.universetoday.com/articles/carbon-rich-molecules-write-the-rules-of-enceladuss-ocean-floor
-
-- A 'Super' Long Night's Yule Moon Rounds Out 2026
-  Link: https://www.universetoday.com/articles/a-super-long-nights-moon-yule-moon
-
-- Satellites Can Detect AI Data Center Pollution From Space
-  Link: https://www.universetoday.com/articles/satellites-can-detect-ai-data-center-pollution-from-space
-
-- Trappist-1 System Could Be Plagued By False Positive Biosignatures, Says Paper
-  Link: https://www.universetoday.com/articles/trappist-1-system-could-be-plagued-by-false-positive-biosignatures-says-paper
-
-- The Rise of Astrosociology: The Human Condition and AI Stress Tools in Space
-  Link: https://www.universetoday.com/articles/the-rise-of-astrosociology-the-human-condition-and-ai-stress-tools-in-space
 
 === ESA Top News ===
 - Key outcomes of the 353rd ESA Council meeting
@@ -91,9 +91,6 @@ Generated on: 2026-12-17 14:44:17 UTC
 
 - ESA Member States make historic decision for Europe’s future in space exploration
   Link: https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration
-
-- Dimorphos asteroid casts shade on its Didymos parent
-  Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent
 
 - Watch live: MetOp-SG-B1 launch on Ariane 6
   Link: https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6
@@ -112,6 +109,9 @@ Generated on: 2026-12-17 14:44:17 UTC
 
 - BepiColombo orbiters to separate on 9–10 December
   Link: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december
+
+- Hera’s asteroid shows its crater face
+  Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2
 
 === Phys.org Archaeology ===
 No matching news found for today based on keywords.
