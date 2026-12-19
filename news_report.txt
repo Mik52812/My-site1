@@ -1,33 +1,33 @@
 === DAILY SCIENCE NEWS REPORT ===
-Generated on: 2026-12-18 14:29:45 UTC
+Generated on: 2026-12-19 13:41:52 UTC
 
 === NASA News ===
-- Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form
-  Link: https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/
+- APOD: 2026 December 19 – Pinhole Panorama Solargraph
+  Link: https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/
 
-- APOD: 2026 December 18 – Candidate GRB Lens Pair
-  Link: https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/
+- Space Technology Early Stage Innovations Smallsat Technology Partnerships Released
+  Link: https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/
 
-- A Gold View of the Blue Planet
-  Link: https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/
+- NASA-Supported Mission to Test Cryogenic Propellant Technologies
+  Link: https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/
 
-- NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control
-  Link: https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/
+- NASA Takes Quantum Communications to Skies
+  Link: https://www.nasa.gov/aeronautics/quantum-communications-first/
 
-- Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles
-  Link: https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/
+- Space Station Festivities
+  Link: https://www.nasa.gov/image-article/space-station-festivities/
 
-- Northern Coalsack Nebula
-  Link: https://www.nasa.gov/image-article/northern-coalsack-nebula/
+- NASA’s Dragonfly Gears Up to Probe Titan, Element by Element
+  Link: https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/
 
-- NASA Updates Exploration Architecture to Align with Space Policy
-  Link: https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/
+- EIC: Earth Science Technology Office
+  Link: https://science.nasa.gov/svs/eic-earth-science-technology-office/
 
-- APOD: 2026 December 17 – Geminids Between Winter Walnut Trees
-  Link: https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/
+- NASA Announces New Awards for 11 Innovative Aerospace Concepts
+  Link: https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/
 
-- Terra’s Parting Shot
-  Link: https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/
+- Venus Atmosphere and Cloud Particle Sample Return for Astrobiology
+  Link: https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/
 
 === Space News ===
 - Using space to fix the weather forecast with Rei Goffer
@@ -61,6 +61,18 @@ Generated on: 2026-12-18 14:29:45 UTC
   Link: https://spacenews.com/finding-the-gaps-in-space-situational-awareness/
 
 === Universe Today ===
+- NASA’s New Sun-Watching Quartet Just Nailed a Solar Storm Arrival Time to Within 30 Minutes
+  Link: https://www.universetoday.com/articles/nasas-new-sun-watching-quartet-just-nailed-a-solar-storm-arrival-time-to-within-30-minutes
+
+- Future Moon Bases Could Look Like Ancient Pyramids
+  Link: https://www.universetoday.com/articles/future-moon-bases-could-look-like-ancient-pyramids
+
+- Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way
+  Link: https://www.universetoday.com/articles/heres-what-happened-the-last-time-a-massive-galaxy-collided-with-the-milky-way
+
+- Swapping Giant Telescopes for Tiny Arrays Could Supercharge Deep-Space Lasers
+  Link: https://www.universetoday.com/articles/swapping-giant-telescopes-for-tiny-arrays-could-supercharge-deep-space-lasers
+
 - The Latest Signatory to the Artemis Accords is Kazakhstan
   Link: https://www.universetoday.com/articles/the-latest-signatory-to-the-artemis-accords-is-kazakhstan
 
@@ -76,13 +88,13 @@ Generated on: 2026-12-18 14:29:45 UTC
 - The Hubble Probes a Dark Nebula and Finds frEGGs
   Link: https://www.universetoday.com/articles/the-hubble-probes-a-dark-nebula-and-finds-freggs
 
-- Could Hungry Martian Microbes Be Breathing in the Red Planet's Thin Air?
-  Link: https://www.universetoday.com/articles/could-hungry-martian-microbes-be-breathing-in-the-red-planets-thin-air
-
-- A Brief-ish History of METI. Part V: METI as its Own Field of Study
-  Link: https://www.universetoday.com/articles/a-brief-ish-history-of-meti-part-v-meti-as-its-own-field-of-study
-
 === ESA Top News ===
+- Evidence stacks up: Webb details some of first stars to form
+  Link: https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form
+
+- Watch live: MetOp-SG-B1 launch on Ariane 6
+  Link: https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6
+
 - Key outcomes of the 353rd ESA Council meeting
   Link: https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting
 
@@ -91,9 +103,6 @@ Generated on: 2026-12-18 14:29:45 UTC
 
 - ESA Member States make historic decision for Europe’s future in space exploration
   Link: https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration
-
-- Watch live: MetOp-SG-B1 launch on Ariane 6
-  Link: https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6
 
 - Hera’s asteroids glimpsed in alignment
   Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment
@@ -109,9 +118,6 @@ Generated on: 2026-12-18 14:29:45 UTC
 
 - BepiColombo orbiters to separate on 9–10 December
   Link: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december
-
-- Hera’s asteroid shows its crater face
-  Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2
 
 === Phys.org Archaeology ===
 No matching news found for today based on keywords.
