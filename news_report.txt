@@ -1,7 +1,10 @@
 === DAILY SCIENCE NEWS REPORT ===
-Generated on: 2026-12-19 13:41:52 UTC
+Generated on: 2026-12-20 13:55:48 UTC
 
 === NASA News ===
+- APOD: 2026 December 20 – Solstice: A Year of California Sunsets
+  Link: https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/
+
 - APOD: 2026 December 19 – Pinhole Panorama Solargraph
   Link: https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/
 
@@ -25,9 +28,6 @@ Generated on: 2026-12-19 13:41:52 UTC
 
 - NASA Announces New Awards for 11 Innovative Aerospace Concepts
   Link: https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/
-
-- Venus Atmosphere and Cloud Particle Sample Return for Astrobiology
-  Link: https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/
 
 === Space News ===
 - Using space to fix the weather forecast with Rei Goffer
@@ -85,15 +85,12 @@ Generated on: 2026-12-19 13:41:52 UTC
 - These SMBH Are Really Close Together and Could Merge in 2 Billion Years
   Link: https://www.universetoday.com/articles/these-smbh-are-really-close-together-and-could-merge-in-2-billion-years
 
-- The Hubble Probes a Dark Nebula and Finds frEGGs
-  Link: https://www.universetoday.com/articles/the-hubble-probes-a-dark-nebula-and-finds-freggs
-
 === ESA Top News ===
-- Evidence stacks up: Webb details some of first stars to form
-  Link: https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form
-
 - Watch live: MetOp-SG-B1 launch on Ariane 6
   Link: https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6
+
+- Evidence stacks up: Webb details some of first stars to form
+  Link: https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form
 
 - Key outcomes of the 353rd ESA Council meeting
   Link: https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting
