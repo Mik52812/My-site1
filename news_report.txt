@@ -1,7 +1,16 @@
 === DAILY SCIENCE NEWS REPORT ===
-Generated on: 2026-12-20 13:55:48 UTC
+Generated on: 2026-12-21 17:22:58 UTC
 
 === NASA News ===
+- NASA Odyssey’s Final Images of Mars Show Cratered Landscape
+  Link: https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/
+
+- NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior
+  Link: https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/
+
+- APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy
+  Link: https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/
+
 - APOD: 2026 December 20 – Solstice: A Year of California Sunsets
   Link: https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/
 
@@ -19,15 +28,6 @@ Generated on: 2026-12-20 13:55:48 UTC
 
 - Space Station Festivities
   Link: https://www.nasa.gov/image-article/space-station-festivities/
-
-- NASA’s Dragonfly Gears Up to Probe Titan, Element by Element
-  Link: https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/
-
-- EIC: Earth Science Technology Office
-  Link: https://science.nasa.gov/svs/eic-earth-science-technology-office/
-
-- NASA Announces New Awards for 11 Innovative Aerospace Concepts
-  Link: https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/
 
 === Space News ===
 - Using space to fix the weather forecast with Rei Goffer
@@ -61,6 +61,12 @@ Generated on: 2026-12-20 13:55:48 UTC
   Link: https://spacenews.com/finding-the-gaps-in-space-situational-awareness/
 
 === Universe Today ===
+- Asteroid Bennu Delivered the Missing Pieces of Life’s Energy Molecule
+  Link: https://www.universetoday.com/articles/asteroid-bennu-delivered-the-missing-pieces-of-lifes-energy-molecule
+
+- New Study Shows that 3I/ATLAS is Similar to Objects in the Solar System
+  Link: https://www.universetoday.com/articles/new-study-shows-that-3iatlas-is-similar-to-objects-in-the-solar-system
+
 - NASA’s New Sun-Watching Quartet Just Nailed a Solar Storm Arrival Time to Within 30 Minutes
   Link: https://www.universetoday.com/articles/nasas-new-sun-watching-quartet-just-nailed-a-solar-storm-arrival-time-to-within-30-minutes
 
@@ -79,13 +85,13 @@ Generated on: 2026-12-20 13:55:48 UTC
 - Earth's Ocean Glint Will Help the Habitable Worlds Observatory in its Search
   Link: https://www.universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search
 
-- Most Small Near-Earth Asteroids Are Spinning Wildly Fast
-  Link: https://www.universetoday.com/articles/most-small-near-earth-asteroids-are-spinning-wildly-fast
-
-- These SMBH Are Really Close Together and Could Merge in 2 Billion Years
-  Link: https://www.universetoday.com/articles/these-smbh-are-really-close-together-and-could-merge-in-2-billion-years
-
 === ESA Top News ===
+- New brain for Galileo
+  Link: https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo
+
+- Hera asteroid mission versus boulders: what next?
+  Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next
+
 - Watch live: MetOp-SG-B1 launch on Ariane 6
   Link: https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6
 
@@ -109,12 +115,6 @@ Generated on: 2026-12-20 13:55:48 UTC
 
 - Deep space first: Hera asteroid mission learns to fly itself
   Link: https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself
-
-- First images from Roman space telescope unveiled
-  Link: https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled
-
-- BepiColombo orbiters to separate on 9–10 December
-  Link: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december
 
 === Phys.org Archaeology ===
 No matching news found for today based on keywords.
