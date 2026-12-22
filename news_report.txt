@@ -1,7 +1,28 @@
 === DAILY SCIENCE NEWS REPORT ===
-Generated on: 2026-12-21 17:22:58 UTC
+Generated on: 2026-12-22 15:23:57 UTC
 
 === NASA News ===
+- APOD: 2026 December 22 – Stars Dance and Sing with Gaia
+  Link: https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/
+
+- Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’
+  Link: https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/
+
+- NASA Awards Contracts to Expand Moon Base Development
+  Link: https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/
+
+- NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers
+  Link: https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/
+
+- NASA Looks Ahead to Moon Base Mission Control
+  Link: https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/
+
+- NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel
+  Link: https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/
+
+- SpaceX Super Heavy Booster Heads to Launch Pad
+  Link: https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/
+
 - NASA Odyssey’s Final Images of Mars Show Cratered Landscape
   Link: https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/
 
@@ -11,25 +32,10 @@ Generated on: 2026-12-21 17:22:58 UTC
 - APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy
   Link: https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/
 
-- APOD: 2026 December 20 – Solstice: A Year of California Sunsets
-  Link: https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/
-
-- APOD: 2026 December 19 – Pinhole Panorama Solargraph
-  Link: https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/
-
-- Space Technology Early Stage Innovations Smallsat Technology Partnerships Released
-  Link: https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/
-
-- NASA-Supported Mission to Test Cryogenic Propellant Technologies
-  Link: https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/
-
-- NASA Takes Quantum Communications to Skies
-  Link: https://www.nasa.gov/aeronautics/quantum-communications-first/
-
-- Space Station Festivities
-  Link: https://www.nasa.gov/image-article/space-station-festivities/
-
 === Space News ===
+- Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat
+  Link: https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/
+
 - Using space to fix the weather forecast with Rei Goffer
   Link: https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/
 
@@ -57,10 +63,19 @@ Generated on: 2026-12-21 17:22:58 UTC
 - A new test for Space Force acquisition
   Link: https://spacenews.com/a-new-test-for-space-force-acquisition/
 
-- Finding the gaps in space situational awareness
-  Link: https://spacenews.com/finding-the-gaps-in-space-situational-awareness/
-
 === Universe Today ===
+- Top Skywatching Events for 2027
+  Link: https://www.universetoday.com/articles/top-skywatching-events-for-2027
+
+- Why Parasitic Space Aliens Could Be The Real Grinches
+  Link: https://www.universetoday.com/articles/why-parasitic-space-aliens-could-be-the-real-grinches
+
+- New Study Suggests Looking for Dark Matter in the Very Early Universe
+  Link: https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe
+
+- SpaceX Catches Starship Booster, Setting Stage for a Rocket Milestone
+  Link: https://www.universetoday.com/articles/spacex-catches-starship-booster-setting-stage-for-a-rocket-milestone
+
 - Asteroid Bennu Delivered the Missing Pieces of Life’s Energy Molecule
   Link: https://www.universetoday.com/articles/asteroid-bennu-delivered-the-missing-pieces-of-lifes-energy-molecule
 
@@ -73,27 +88,21 @@ Generated on: 2026-12-21 17:22:58 UTC
 - Future Moon Bases Could Look Like Ancient Pyramids
   Link: https://www.universetoday.com/articles/future-moon-bases-could-look-like-ancient-pyramids
 
-- Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way
-  Link: https://www.universetoday.com/articles/heres-what-happened-the-last-time-a-massive-galaxy-collided-with-the-milky-way
-
-- Swapping Giant Telescopes for Tiny Arrays Could Supercharge Deep-Space Lasers
-  Link: https://www.universetoday.com/articles/swapping-giant-telescopes-for-tiny-arrays-could-supercharge-deep-space-lasers
-
-- The Latest Signatory to the Artemis Accords is Kazakhstan
-  Link: https://www.universetoday.com/articles/the-latest-signatory-to-the-artemis-accords-is-kazakhstan
-
-- Earth's Ocean Glint Will Help the Habitable Worlds Observatory in its Search
-  Link: https://www.universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search
-
 === ESA Top News ===
+- Extended Hera mission will go to unknown asteroid
+  Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid
+
+- Artemis solar wing controller tested in Europe
+  Link: https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe
+
+- Watch live: MetOp-SG-B1 launch on Ariane 6
+  Link: https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6
+
 - New brain for Galileo
   Link: https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo
 
 - Hera asteroid mission versus boulders: what next?
   Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next
-
-- Watch live: MetOp-SG-B1 launch on Ariane 6
-  Link: https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6
 
 - Evidence stacks up: Webb details some of first stars to form
   Link: https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form
@@ -109,12 +118,6 @@ Generated on: 2026-12-21 17:22:58 UTC
 
 - Hera’s asteroids glimpsed in alignment
   Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment
-
-- Arrival: BepiColombo becomes first two-spacecraft mission at Mercury
-  Link: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury
-
-- Deep space first: Hera asteroid mission learns to fly itself
-  Link: https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself
 
 === Phys.org Archaeology ===
 No matching news found for today based on keywords.
