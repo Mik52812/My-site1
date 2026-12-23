@@ -1,7 +1,22 @@
 === DAILY SCIENCE NEWS REPORT ===
-Generated on: 2026-12-22 15:23:57 UTC
+Generated on: 2026-12-23 15:19:51 UTC
 
 === NASA News ===
+- APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7
+  Link: https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/
+
+- NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage
+  Link: https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/
+
+- NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module
+  Link: https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/
+
+- NASA’s Golden Age: Historic 2026, From Moon to Mars
+  Link: https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/
+
+- Space Out in the Large Magellanic Cloud
+  Link: https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/
+
 - APOD: 2026 December 22 – Stars Dance and Sing with Gaia
   Link: https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/
 
@@ -17,22 +32,10 @@ Generated on: 2026-12-22 15:23:57 UTC
 - NASA Looks Ahead to Moon Base Mission Control
   Link: https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/
 
-- NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel
-  Link: https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/
-
-- SpaceX Super Heavy Booster Heads to Launch Pad
-  Link: https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/
-
-- NASA Odyssey’s Final Images of Mars Show Cratered Landscape
-  Link: https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/
-
-- NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior
-  Link: https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/
-
-- APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy
-  Link: https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/
-
 === Space News ===
+- Italian startup Space Industries maps growth plans for new factory
+  Link: https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/
+
 - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat
   Link: https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/
 
@@ -60,10 +63,19 @@ Generated on: 2026-12-22 15:23:57 UTC
 - Space Force targets budget and procurement rules in next phase of reforms
   Link: https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/
 
-- A new test for Space Force acquisition
-  Link: https://spacenews.com/a-new-test-for-space-force-acquisition/
-
 === Universe Today ===
+- NASA Moves Forward on Phase II Design for a Kilometer-Wide "Super Telescope" on the Moon
+  Link: https://www.universetoday.com/articles/nasa-moves-forward-on-phase-ii-design-for-a-kilometer-wide-super-telescope-on-the-moon
+
+- SpaceX Completes Starship Double Catch for the First Time, Ushering In Full Rocket Reusability
+  Link: https://www.universetoday.com/articles/spacex-completes-starship-double-catch-for-the-first-time-ushering-in-full-rocket-reusability
+
+- Scientists Release First 3D Images of Solar Wind Taken By The PUNCH Mission
+  Link: https://www.universetoday.com/articles/scientists-release-first-3d-images-of-solar-wind
+
+- NASA Selects Voyager Technologies To Deliver Technology Demonstrator For Their Moon Base
+  Link: https://www.universetoday.com/articles/nasa-selects-voyager-technologies-to-deliver-technology-demonstrator-for-their-moon-base
+
 - Top Skywatching Events for 2027
   Link: https://www.universetoday.com/articles/top-skywatching-events-for-2027
 
@@ -79,24 +91,18 @@ Generated on: 2026-12-22 15:23:57 UTC
 - Asteroid Bennu Delivered the Missing Pieces of Life’s Energy Molecule
   Link: https://www.universetoday.com/articles/asteroid-bennu-delivered-the-missing-pieces-of-lifes-energy-molecule
 
-- New Study Shows that 3I/ATLAS is Similar to Objects in the Solar System
-  Link: https://www.universetoday.com/articles/new-study-shows-that-3iatlas-is-similar-to-objects-in-the-solar-system
-
-- NASA’s New Sun-Watching Quartet Just Nailed a Solar Storm Arrival Time to Within 30 Minutes
-  Link: https://www.universetoday.com/articles/nasas-new-sun-watching-quartet-just-nailed-a-solar-storm-arrival-time-to-within-30-minutes
-
-- Future Moon Bases Could Look Like Ancient Pyramids
-  Link: https://www.universetoday.com/articles/future-moon-bases-could-look-like-ancient-pyramids
-
 === ESA Top News ===
+- Hera’s asteroids spotlit in sunlight
+  Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-spotlit-in-sunlight
+
+- Watch live: MetOp-SG-B1 launch on Ariane 6
+  Link: https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6
+
 - Extended Hera mission will go to unknown asteroid
   Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid
 
 - Artemis solar wing controller tested in Europe
   Link: https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe
-
-- Watch live: MetOp-SG-B1 launch on Ariane 6
-  Link: https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6
 
 - New brain for Galileo
   Link: https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo
@@ -115,9 +121,6 @@ Generated on: 2026-12-22 15:23:57 UTC
 
 - ESA Member States make historic decision for Europe’s future in space exploration
   Link: https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration
-
-- Hera’s asteroids glimpsed in alignment
-  Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment
 
 === Phys.org Archaeology ===
 No matching news found for today based on keywords.
