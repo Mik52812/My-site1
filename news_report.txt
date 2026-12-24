@@ -1,7 +1,25 @@
 === DAILY SCIENCE NEWS REPORT ===
-Generated on: 2026-12-23 15:19:51 UTC
+Generated on: 2026-12-24 15:13:18 UTC
 
 === NASA News ===
+- NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere
+  Link: https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/
+
+- APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays
+  Link: https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/
+
+- Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars
+  Link: https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/
+
+- NASA’s MoonFall Lunar Drones Taking Shape at JPL
+  Link: https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/
+
+- NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission
+  Link: https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/
+
+- Christmas in Low Earth Orbit
+  Link: https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/
+
 - APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7
   Link: https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/
 
@@ -13,24 +31,6 @@ Generated on: 2026-12-23 15:19:51 UTC
 
 - NASA’s Golden Age: Historic 2026, From Moon to Mars
   Link: https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/
-
-- Space Out in the Large Magellanic Cloud
-  Link: https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/
-
-- APOD: 2026 December 22 – Stars Dance and Sing with Gaia
-  Link: https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/
-
-- Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’
-  Link: https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/
-
-- NASA Awards Contracts to Expand Moon Base Development
-  Link: https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/
-
-- NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers
-  Link: https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/
-
-- NASA Looks Ahead to Moon Base Mission Control
-  Link: https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/
 
 === Space News ===
 - Italian startup Space Industries maps growth plans for new factory
@@ -64,6 +64,12 @@ Generated on: 2026-12-23 15:19:51 UTC
   Link: https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/
 
 === Universe Today ===
+- Could Life Have Ever Existed on Venus?
+  Link: https://www.universetoday.com/articles/could-life-have-ever-existed-on-venus
+
+- Asteroid Ryugu Once Harbored an Underground, Almost-Freshwater Ocean Perfect for Prebiotic Chemistry
+  Link: https://www.universetoday.com/articles/asteroid-ryugu-once-harbored-an-underground-almost-freshwater-ocean-perfect-for-prebiotic-chemistry
+
 - NASA Moves Forward on Phase II Design for a Kilometer-Wide "Super Telescope" on the Moon
   Link: https://www.universetoday.com/articles/nasa-moves-forward-on-phase-ii-design-for-a-kilometer-wide-super-telescope-on-the-moon
 
@@ -85,18 +91,9 @@ Generated on: 2026-12-23 15:19:51 UTC
 - New Study Suggests Looking for Dark Matter in the Very Early Universe
   Link: https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe
 
-- SpaceX Catches Starship Booster, Setting Stage for a Rocket Milestone
-  Link: https://www.universetoday.com/articles/spacex-catches-starship-booster-setting-stage-for-a-rocket-milestone
-
-- Asteroid Bennu Delivered the Missing Pieces of Life’s Energy Molecule
-  Link: https://www.universetoday.com/articles/asteroid-bennu-delivered-the-missing-pieces-of-lifes-energy-molecule
-
 === ESA Top News ===
 - Hera’s asteroids spotlit in sunlight
   Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-spotlit-in-sunlight
-
-- Watch live: MetOp-SG-B1 launch on Ariane 6
-  Link: https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6
 
 - Extended Hera mission will go to unknown asteroid
   Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid
@@ -121,6 +118,9 @@ Generated on: 2026-12-23 15:19:51 UTC
 
 - ESA Member States make historic decision for Europe’s future in space exploration
   Link: https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration
+
+- Hera’s asteroids glimpsed in alignment
+  Link: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment
 
 === Phys.org Archaeology ===
 No matching news found for today based on keywords.
