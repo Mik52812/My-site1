@@ -1,7 +1,10 @@
 === DAILY SCIENCE NEWS REPORT ===
-Generated on: 2026-12-24 15:13:18 UTC
+Generated on: 2026-12-25 15:19:43 UTC
 
 === NASA News ===
+- APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel
+  Link: https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/
+
 - NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere
   Link: https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/
 
@@ -28,9 +31,6 @@ Generated on: 2026-12-24 15:13:18 UTC
 
 - NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module
   Link: https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/
-
-- NASA’s Golden Age: Historic 2026, From Moon to Mars
-  Link: https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/
 
 === Space News ===
 - Italian startup Space Industries maps growth plans for new factory
