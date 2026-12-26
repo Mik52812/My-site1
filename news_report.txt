@@ -1,7 +1,10 @@
 === DAILY SCIENCE NEWS REPORT ===
-Generated on: 2026-12-25 15:19:43 UTC
+Generated on: 2026-12-26 14:32:53 UTC
 
 === NASA News ===
+- APOD: 2026 December 26 – Starry Night by Jean-François Millet
+  Link: https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/
+
 - APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel
   Link: https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/
 
@@ -28,9 +31,6 @@ Generated on: 2026-12-25 15:19:43 UTC
 
 - NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage
   Link: https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/
-
-- NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module
-  Link: https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/
 
 === Space News ===
 - Italian startup Space Industries maps growth plans for new factory
